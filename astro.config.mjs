@@ -1,1 +1,3 @@
-import { defineConfig } from 'astro/config';\nexport default defineConfig({});\n
+import { defineConfig } from 'astro/config';
+
+export default defineConfig({});
