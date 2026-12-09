@@ -1,2 +1,1 @@
-# pink-pawprint-press
-The official home of The Pink Pawprint Press.
+# The Pink Pawprint Press\n\nA cozy animal-family publication built with Astro.\n\nNetlify build command: `npm run build`\nPublish directory: `dist`\n
